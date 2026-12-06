@@ -1,0 +1,2 @@
+-- RJ Core — Client Events
+-- Placeholder for additional client events

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="RJ Business Solutions World architecture">
+  <title>RJ Business Solutions World architecture</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a94b0"/></marker>
+    <style>
+      text{font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#e9ecf5}
+      .t{font-size:20px;font-weight:700}
+      .n{font-size:15px;font-weight:600}
+      .b{font-size:12.5px;fill:#aab3cc}
+      .g{font-size:12.5px;fill:#d4af37;font-weight:600;letter-spacing:.06em}
+      .box{fill:#121b38;stroke:#3a4670;stroke-width:1.25}
+      .hot{fill:#1d2a55;stroke:#d4af37;stroke-width:2}
+      .ln{stroke:#8a94b0;stroke-width:1.5;fill:none}
+    </style>
+  </defs>
+  <rect width="960" height="560" rx="16" fill="#0b1228"/>
+  <rect x="24" y="546" width="912" height="4" rx="2" fill="#d4af37"/>
+  <text x="32" y="48" class="g">RJ BUSINESS SOLUTIONS WORLD</text>
+  <text x="32" y="76" class="t">System architecture</text>
+
+  <!-- players -->
+  <rect class="box" x="32" y="196" width="196" height="88" rx="10"/>
+  <text x="50" y="224" class="n">Players</text>
+  <text x="50" y="246" class="b">FiveM game client</text>
+  <text x="50" y="266" class="b">UDP/TCP 30120</text>
+
+  <!-- repo -->
+  <rect class="box" x="32" y="404" width="196" height="96" rx="10"/>
+  <text x="50" y="432" class="n">This repository</text>
+  <text x="50" y="454" class="b">rj-* resources, schema,</text>
+  <text x="50" y="474" class="b">config template, CI</text>
+
+  <!-- host -->
+  <rect x="268" y="104" width="660" height="420" rx="14" fill="none" stroke="#3a4670" stroke-dasharray="5 5"/>
+  <text x="290" y="132" class="g">SELF-HOSTED SERVER</text>
+
+  <rect class="box" x="290" y="148" width="250" height="64" rx="10"/>
+  <text x="308" y="174" class="n">txAdmin</text>
+  <text x="308" y="196" class="b">restarts, logs, player admin</text>
+
+  <rect class="box" x="290" y="232" width="616" height="196" rx="10"/>
+  <text x="308" y="258" class="n">FXServer (Lua 5.4)</text>
+
+  <rect class="hot" x="308" y="272" width="580" height="60" rx="8"/>
+  <text x="326" y="296" class="n">RJ resources</text>
+  <text x="326" y="318" class="b">rj-core · rj-banking · rj-jobs · rj-ui · rj-vicecityrick</text>
+
+  <rect class="box" x="308" y="344" width="282" height="68" rx="8"/>
+  <text x="326" y="370" class="n">Framework</text>
+  <text x="326" y="392" class="b">es_extended (ESX)</text>
+
+  <rect class="box" x="606" y="344" width="282" height="68" rx="8"/>
+  <text x="624" y="370" class="n">NUI layer</text>
+  <text x="624" y="392" class="b">HTML · CSS · JS in rj-ui</text>
+
+  <rect class="box" x="290" y="448" width="250" height="60" rx="10"/>
+  <text x="308" y="474" class="n">MariaDB / MySQL</text>
+  <text x="308" y="494" class="b">rj_transactions, rj_player_meta</text>
+
+  <path class="ln" d="M228 240H290" marker-end="url(#a)"/>
+  <path class="ln" d="M415 212V232" marker-end="url(#a)"/>
+  <path class="ln" d="M415 428V448" marker-end="url(#a)"/>
+  <text x="426" y="443" class="b">oxmysql</text>
+  <path class="ln" d="M228 452H252V400H290" marker-end="url(#a)"/>
+  <text x="566" y="474" class="b">deploy-resources.ps1 copies rj-* in;</text>
+  <text x="566" y="494" class="b">server state never leaves the host</text>
+</svg>

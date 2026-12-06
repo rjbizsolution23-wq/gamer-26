@@ -1,0 +1,25 @@
+{
+  "digital_twin_id": "rick_jefferson_twin",
+  "author": "Rick Jefferson | RJ Business Solutions",
+  "shaders": {
+    "head_skin": {
+      "shader_model": "Subsurface_Scattering_Profile",
+      "diffuse_map": "rick_jefferson_twin_head_diffuse_4k.dds",
+      "normal_map": "rick_jefferson_twin_head_normal_4k.dds",
+      "specular_roughness_map": "rick_jefferson_twin_head_roughness_4k.dds",
+      "subsurface_color": [
+        0.95,
+        0.45,
+        0.35
+      ],
+      "subsurface_radius": 1.2,
+      "micro_detail_tile": 16.0
+    },
+    "eyes": {
+      "shader_model": "Parallax_Iris_Occlusion",
+      "iris_color_map": "rick_jefferson_twin_eye_iris.dds",
+      "cornea_roughness": 0.02,
+      "sclera_blood_vessels": 0.15
+    }
+  }
+}

@@ -1,0 +1,4905 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CPedVariationInfo name="mp_m_heist3">
+ <bHasTexVariations value="false" />
+ <bHasDrawblVariations value="false" />
+ <bHasLowLODs value="false" />
+ <bIsSuperLOD value="false" />
+ <availComp>255 0 255 255 1 2 3 4 5 6 7 8</availComp>
+ <aComponentData3 itemType="CPVComponentData">
+  <Item>
+   <numAvailTex value="111" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="3" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+  <Item>
+   <numAvailTex value="46" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="17" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="17" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="17" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="17" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="17" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="17" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="1" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+  <Item>
+   <numAvailTex value="104" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="26" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="26" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="6" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="6" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+  <Item>
+   <numAvailTex value="1" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+  <Item>
+   <numAvailTex value="14" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="11" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="11" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+  <Item>
+   <numAvailTex value="106" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="3" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="2" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+  <Item>
+   <numAvailTex value="3" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="3" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="3" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="3" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+  <Item>
+   <numAvailTex value="27" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="5" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+  <Item>
+   <numAvailTex value="119" />
+   <aDrawblData3 itemType="CPVDrawblData">
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="0" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+    <Item>
+     <propMask value="1" />
+     <numAlternatives value="1" />
+     <aTexData itemType="CPVTextureData">
+      <Item>
+       <texId value="0" />
+       <distribution value="255" />
+      </Item>
+     </aTexData>
+     <clothData>
+      <ownsCloth value="false" />
+     </clothData>
+    </Item>
+   </aDrawblData3>
+  </Item>
+ </aComponentData3>
+ <aSelectionSets itemType="CPedSelectionSet" />
+ <compInfos itemType="CComponentInfo">
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="1" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="2" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="3" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="4" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="5" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_lower_fireman</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="4" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_gas_mask</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="65536" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_upper_fireman</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_upper_fireman</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="1" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="1" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_upper_waterproof</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="2" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_upper_waterproof</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="3" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_upper_waterproof</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="4" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_upper_waterproof</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="5" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="6" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="2" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="3" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="4" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="5" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="7" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="8" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="9" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="10" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="11" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="12" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="13" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_lower_extreme</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="4" />
+   <pedXml_drawblIdx value="1" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="6" />
+  </Item>
+  <Item>
+   <pedXml_audioID>cloth_upper_jacket_cotton</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="6" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="14" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="7" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="512" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="1" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="2" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="7" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="4" />
+   <pedXml_drawblIdx value="2" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="4" />
+   <pedXml_drawblIdx value="3" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="6" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="3" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="8" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="32" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="5" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="32" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="5" />
+   <pedXml_drawblIdx value="1" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="32" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="5" />
+   <pedXml_drawblIdx value="2" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="32" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="5" />
+   <pedXml_drawblIdx value="3" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="4" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="15" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="512" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="5" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="6" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="7" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="7" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="8" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="16" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="9" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="17" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="10" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="4" />
+   <pedXml_drawblIdx value="4" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="4" />
+   <pedXml_drawblIdx value="5" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="11" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="8" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="9" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="10" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="11" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="9" />
+   <pedXml_drawblIdx value="0" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="9" />
+   <pedXml_drawblIdx value="1" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="9" />
+   <pedXml_drawblIdx value="2" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="18" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="7" />
+   <pedXml_drawblIdx value="1" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="7" />
+   <pedXml_drawblIdx value="2" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="4" />
+   <pedXml_drawblIdx value="6" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="12" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="8" />
+   <pedXml_drawblIdx value="13" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="12" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="13" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="14" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="1" />
+   <pedXml_drawblIdx value="19" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="9" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="10" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="11" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="15" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="16" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="11" />
+   <pedXml_drawblIdx value="17" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="12" />
+  </Item>
+  <Item>
+   <pedXml_audioID>none</pedXml_audioID>
+   <pedXml_audioID2>none</pedXml_audioID2>
+   <pedXml_expressionMods>0 0 0 0 0</pedXml_expressionMods>
+   <flags value="0" />
+   <inclusions>0</inclusions>
+   <exclusions>0</exclusions>
+   <pedXml_vfxComps>PV_COMP_HEAD</pedXml_vfxComps>
+   <pedXml_flags value="0" />
+   <pedXml_compIdx value="10" />
+   <pedXml_drawblIdx value="13" />
+  </Item>
+ </compInfos>
+ <propInfo>
+  <numAvailProps value="12" />
+  <aPropMetaData itemType="CPedPropMetaData">
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags />
+    <propFlags value="65537" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="0" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags>PRF_ALPHA</renderFlags>
+    <propFlags value="65537" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="1" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags>PRF_ALPHA</renderFlags>
+    <propFlags value="65537" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="2" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags>PRF_ALPHA</renderFlags>
+    <propFlags value="65537" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="3" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags>PRF_ALPHA</renderFlags>
+    <propFlags value="65537" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="4" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="3" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="4" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="5" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="6" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="7" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="8" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="9" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="10" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="11" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="12" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="13" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="14" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="15" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="16" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="17" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="18" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="19" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="20" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="21" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="22" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="23" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="24" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="25" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags />
+    <propFlags value="65537" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="5" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="3" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="4" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="5" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="6" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="7" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="8" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="9" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="10" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="11" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="12" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="13" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="14" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="15" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="16" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="17" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="18" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="19" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="20" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="21" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="22" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="23" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="24" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="25" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags />
+    <propFlags value="65537" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="6" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags>PRF_ALPHA</renderFlags>
+    <propFlags value="66080" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="7" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="3" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags />
+    <propFlags value="66561" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="8" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>-0.5 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="3" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="4" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="5" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="6" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="7" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="8" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="9" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="10" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="11" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="12" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="13" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags />
+    <propFlags value="65569" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="9" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>0 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="3" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="4" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="5" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="6" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="7" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags />
+    <propFlags value="1" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="10" />
+    <stickyness value="0" />
+   </Item>
+   <Item>
+    <audioId>none</audioId>
+    <expressionMods>0 0 0 0 0</expressionMods>
+    <texData itemType="CPedPropTexData">
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="0" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="1" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="2" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="3" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="4" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="5" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="6" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+     <Item>
+      <inclusions>0</inclusions>
+      <exclusions>0</exclusions>
+      <texId value="7" />
+      <inclusionId value="0" />
+      <exclusionId value="0" />
+      <distribution value="255" />
+     </Item>
+    </texData>
+    <renderFlags />
+    <propFlags value="1" />
+    <flags value="0" />
+    <anchorId value="0" />
+    <propId value="11" />
+    <stickyness value="0" />
+   </Item>
+  </aPropMetaData>
+  <aAnchors itemType="CAnchorProps">
+   <Item>
+    <props>
+     3 3 3 3 1 26 26 1 4 14
+     8 8
+    </props>
+    <anchor>ANCHOR_HEAD</anchor>
+   </Item>
+  </aAnchors>
+ </propInfo>
+ <dlcName>hash_29927E88</dlcName>
+</CPedVariationInfo>

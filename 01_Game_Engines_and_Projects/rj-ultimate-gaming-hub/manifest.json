@@ -1,0 +1,22 @@
+{
+  "name": "RJ Sovereign Cloud Arcade & Console Hub",
+  "short_name": "RJ Arcade",
+  "description": "24/7 Cloud-Playable Multi-Console Arcade for Firestick, Android TV, Mobile & PC",
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070d",
+  "theme_color": "#00f0ff",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

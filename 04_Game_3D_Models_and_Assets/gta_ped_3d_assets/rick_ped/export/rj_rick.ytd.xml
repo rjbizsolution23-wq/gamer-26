@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureDictionary>
+ <Item>
+  <Name>head_diff_000_a_uni</Name>
+  <Unk32 value="128" />
+  <Usage>DIFFUSE</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="1024" />
+  <Height value="1024" />
+  <MipLevels value="9" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>head_diff_000_a_uni.dds</FileName>
+ </Item>
+ <Item>
+  <Name>uppr_diff_000_a_uni</Name>
+  <Unk32 value="128" />
+  <Usage>DIFFUSE</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="2048" />
+  <Height value="2048" />
+  <MipLevels value="10" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>uppr_diff_000_a_uni.dds</FileName>
+ </Item>
+ <Item>
+  <Name>lowr_diff_000_a_uni</Name>
+  <Unk32 value="128" />
+  <Usage>DIFFUSE</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="2048" />
+  <Height value="2048" />
+  <MipLevels value="10" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>lowr_diff_000_a_uni.dds</FileName>
+ </Item>
+ <Item>
+  <Name>rick_body</Name>
+  <Unk32 value="128" />
+  <Usage>DIFFUSE</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="2048" />
+  <Height value="2048" />
+  <MipLevels value="10" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>rick_body.dds</FileName>
+ </Item>
+ <Item>
+  <Name>rick_head</Name>
+  <Unk32 value="128" />
+  <Usage>DIFFUSE</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="1024" />
+  <Height value="1024" />
+  <MipLevels value="9" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>rick_head.dds</FileName>
+ </Item>
+ <Item>
+  <Name>head_normal_000</Name>
+  <Unk32 value="128" />
+  <Usage>BUMP</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="16" />
+  <Height value="16" />
+  <MipLevels value="3" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>head_normal_000.dds</FileName>
+ </Item>
+ <Item>
+  <Name>head_spec_000</Name>
+  <Unk32 value="128" />
+  <Usage>SPECULAR</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="16" />
+  <Height value="16" />
+  <MipLevels value="3" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>head_spec_000.dds</FileName>
+ </Item>
+ <Item>
+  <Name>uppr_normal_000</Name>
+  <Unk32 value="128" />
+  <Usage>BUMP</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="16" />
+  <Height value="16" />
+  <MipLevels value="3" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>uppr_normal_000.dds</FileName>
+ </Item>
+ <Item>
+  <Name>uppr_spec_000</Name>
+  <Unk32 value="128" />
+  <Usage>SPECULAR</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="16" />
+  <Height value="16" />
+  <MipLevels value="3" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>uppr_spec_000.dds</FileName>
+ </Item>
+ <Item>
+  <Name>lowr_normal_000</Name>
+  <Unk32 value="128" />
+  <Usage>BUMP</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="16" />
+  <Height value="16" />
+  <MipLevels value="3" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>lowr_normal_000.dds</FileName>
+ </Item>
+ <Item>
+  <Name>lowr_spec_000</Name>
+  <Unk32 value="128" />
+  <Usage>SPECULAR</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="16" />
+  <Height value="16" />
+  <MipLevels value="3" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>lowr_spec_000.dds</FileName>
+ </Item>
+ <Item>
+  <Name>rick_normal_000</Name>
+  <Unk32 value="128" />
+  <Usage>BUMP</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="16" />
+  <Height value="16" />
+  <MipLevels value="3" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>rick_normal_000.dds</FileName>
+ </Item>
+ <Item>
+  <Name>rick_spec_000</Name>
+  <Unk32 value="128" />
+  <Usage>SPECULAR</Usage>
+  <UsageFlags>UNK24</UsageFlags>
+  <ExtraFlags value="0" />
+  <Width value="16" />
+  <Height value="16" />
+  <MipLevels value="3" />
+  <Format>D3DFMT_DXT1</Format>
+  <FileName>rick_spec_000.dds</FileName>
+ </Item>
+</TextureDictionary>

@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lua:
+    name: Lua 5.4 syntax
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install Lua 5.4
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.4
+      - name: Compile every Lua file
+        run: |
+          status=0
+          while IFS= read -r -d '' f; do
+            if ! luac5.4 -p "$f"; then status=1; fi
+          done < <(find server/resources -name '*.lua' -print0)
+          exit $status
+
+  manifests:
+    name: Resource manifests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Every resource has a complete fxmanifest.lua
+        run: |
+          status=0
+          for dir in server/resources/*/; do
+            m="${dir}fxmanifest.lua"
+            if [ ! -f "$m" ]; then echo "::error file=$dir::missing fxmanifest.lua"; status=1; continue; fi
+            for key in fx_version game; do
+              grep -q "^\s*$key" "$m" || { echo "::error file=$m::missing $key"; status=1; }
+            done
+          done
+          exit $status
+
+  secrets:
+    name: Secrets guard
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: server.cfg keeps placeholders only
+        run: |
+          cfg=server/server.cfg
+          bad=$(grep -nE '^\s*(sv_licenseKey|set (steam_webApiKey|discord_botToken))\s' "$cfg" | grep -vE 'YOUR_LICENSE_KEY_HERE|CHANGE_ME' || true)
+          pw=$(grep -nE 'mysql_connection_string' "$cfg" | grep -v 'CHANGE_ME' || true)
+          if [ -n "$bad$pw" ]; then echo "::error file=$cfg::real secret values found"; echo "$bad$pw" | cut -d: -f1 | sed 's/^/line /'; exit 1; fi
+      - name: No env or key files committed
+        run: |
+          found=$(git ls-files | grep -E '(^|/)\.env(\.|$)|\.key$|\.pem$' || true)
+          if [ -n "$found" ]; then echo "::error::sensitive files tracked:"; echo "$found"; exit 1; fi

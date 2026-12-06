@@ -1,0 +1,5 @@
+& 'C:\Users\ricky\projects\gta-empire\tools\blender-5.2.2-windows-x64\blender.exe' --background --python 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\fit1.py' *> 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\p_fit1.log'
+& 'C:\Users\ricky\projects\gta-empire\tools\blender-5.2.2-windows-x64\blender.exe' --background --python 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\fit3.py' *> 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\p_fit3.log'
+& 'C:\Users\ricky\projects\gta-empire\tools\blender-5.2.2-windows-x64\blender.exe' --background --python 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\fit4.py' *> 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\p_fit4.log'
+& 'C:\Users\ricky\projects\gta-empire\tools\blender-5.2.2-windows-x64\blender.exe' --background --python 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\chk3.py' *> 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\p_chk.log'
+'PIPE DONE' | Out-File 'C:\Users\ricky\projects\gta-empire\assets\rick_ped\p_done.log'

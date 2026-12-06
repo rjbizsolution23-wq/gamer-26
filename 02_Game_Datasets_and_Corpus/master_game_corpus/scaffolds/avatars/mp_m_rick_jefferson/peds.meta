@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CPedModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <Name>mp_m_rick_jefferson</Name>
+      <PropsName>mp_m_rick_jefferson_p</PropsName>
+      <ClipDictionaryName>move_m@generic</ClipDictionaryName>
+      <BlendShapeFileName>null</BlendShapeFileName>
+      <ExpressionDictionaryName>null</ExpressionDictionaryName>
+      <ExpressionName>null</ExpressionName>
+      <PedStatsType>PLAYER</PedStatsType>
+      <PedType>CIVMALE</PedType>
+      <VoiceGroup>null</VoiceGroup>
+      <Personality>null</Personality>
+      <MovementClipSet>move_m@generic</MovementClipSet>
+      <MovementAudioDictionary>null</MovementAudioDictionary>
+      <AnimDictName>null</AnimDictName>
+      <TargetingAudioDictionary>null</TargetingAudioDictionary>
+      <DecisionMakerName>DEFAULT</DecisionMakerName>
+    </Item>
+  </InitDatas>
+</CPedModelInfo__InitDataList>

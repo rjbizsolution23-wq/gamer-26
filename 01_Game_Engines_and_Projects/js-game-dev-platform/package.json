@@ -1,0 +1,22 @@
+{
+  "name": "js-game-dev-platform",
+  "version": "1.0.0",
+  "description": "A full-stack web platform for JavaScript game developers.",
+  "main": "backend/index.js",
+  "scripts": {
+    "start": "node backend/index.js",
+    "client": "npm start --prefix src",
+    "dev": "concurrently \"npm run start\" \"npm run client\"",
+    "build": "npm run build --prefix src"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.10.9",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^8.5.1",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "concurrently": "^5.3.0"
+  }
+}

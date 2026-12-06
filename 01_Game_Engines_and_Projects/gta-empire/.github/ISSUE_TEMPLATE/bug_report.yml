@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the city or a resource is broken.
+title: "fix: "
+labels: [bug]
+body:
+  - type: dropdown
+    id: resource
+    attributes:
+      label: Resource
+      options: [rj-core, rj-banking, rj-jobs, rj-ui, rj-vicecityrick, database, docs or tooling, not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Join the server
+        2. Run /...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Server or client console output
+      description: Paste the relevant lines. Remove any keys, tokens or IP addresses first.
+      render: shell
+  - type: input
+    id: build
+    attributes:
+      label: Server artifact and game build
+      placeholder: e.g. artifact 12345, game build 3258

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+vendor/
+.pnp
+.pnp.js
+
+# Build artifacts & binaries
+*.exe
+*.dll
+*.pdb
+*.so
+*.dylib
+*.7z
+*.tar.gz
+
+# Large 3rd-party emulators, installers & tool packages
+**/tools/
+**/launchers/
+**/cores/
+**/roms/
+*blender-*.zip
+*.ydr.xml
+
+# System & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp

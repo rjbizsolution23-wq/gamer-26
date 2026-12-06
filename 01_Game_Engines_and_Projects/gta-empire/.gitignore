@@ -1,0 +1,35 @@
+# FiveM server sensitive files
+server/server.cfg.local
+server/server.cfg.production
+*.key
+.env
+.env.local
+.env.production
+node_modules/
+.next/
+dist/
+# FiveM artifacts
+server/alpine/
+server/citizen/
+server/FXServer.exe
+# Reference repos
+refs/
+# OS
+.DS_Store
+Thumbs.db
+# Blender tooling (large binaries — not version-controlled)
+tools/blender-5.2.2-windows-x64/
+tools/blender-5.2.2-windows-x64.zip
+tools/Sollumz-v2.9.0.zip
+tools/CodeWalker-src/
+# Build / probe logs
+tools/*.log
+tools/*.log.err
+# Scratch probe scripts
+tools/szio_probe*.py
+tools/cwx/
+# Asset source files (large GLBs tracked via Git LFS or separately)
+assets/
+# Large intermediate files >100 MB (GitHub limit)
+# Binary .ydr is tracked; CWXML intermediate is not needed in git
+server/resources/rj-vicecityrick/stream/*.ydr.xml

@@ -1,0 +1,9 @@
+*.jpg binary
+*.png binary
+*.ydr binary
+*.ydd binary
+*.ytd binary
+*.yft binary
+*.lua text eol=lf
+*.sql text eol=lf
+*.md text eol=lf

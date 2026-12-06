@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CPedVariationInfoList>
+  <InitDatas>
+    <Item>
+      <pedName>mp_m_rick_jefferson</pedName>
+      <availComp>
+        <Item>0</Item> <!-- Head / Face Scan -->
+        <Item>1</Item> <!-- Beard / Mask -->
+        <Item>2</Item> <!-- Hair -->
+        <Item>3</Item> <!-- Torso / Upper Body -->
+        <Item>4</Item> <!-- Legs -->
+        <Item>5</Item> <!-- Hands / Bags -->
+        <Item>6</Item> <!-- Shoes -->
+        <Item>8</Item> <!-- Undershirt -->
+        <Item>11</Item> <!-- Top Outer Layer -->
+      </availComp>
+    </Item>
+  </InitDatas>
+</CPedVariationInfoList>

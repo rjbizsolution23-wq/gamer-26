@@ -1,0 +1,117 @@
+{
+  "Pillar_1_Binary_Analysis": [
+    {
+      "name": "ghidra",
+      "repo": "https://github.com/NationalSecurityAgency/ghidra.git",
+      "desc": "Sleigh Decompiler & AST Suite"
+    },
+    {
+      "name": "angr",
+      "repo": "https://github.com/angr/angr.git",
+      "desc": "Symbolic Execution & Binary Analysis"
+    },
+    {
+      "name": "LIEF",
+      "repo": "https://github.com/lief-project/LIEF.git",
+      "desc": "PE/ELF/Mach-O Binary Modification"
+    },
+    {
+      "name": "capstone",
+      "repo": "https://github.com/capstone-engine/capstone.git",
+      "desc": "Multi-arch Disassembler"
+    },
+    {
+      "name": "keystone",
+      "repo": "https://github.com/keystone-engine/keystone.git",
+      "desc": "Multi-arch Assembler"
+    },
+    {
+      "name": "x64dbg",
+      "repo": "https://github.com/x64dbg/x64dbg.git",
+      "desc": "User-mode Debugger"
+    }
+  ],
+  "Pillar_2_Hooking_And_Injection": [
+    {
+      "name": "SafetyHook",
+      "repo": "https://github.com/cursey/safetyhook.git",
+      "desc": "C++20 Inline & Mid-function Hooking"
+    },
+    {
+      "name": "PolyHook_2_0",
+      "repo": "https://github.com/stevemk14ebr/PolyHook_2_0.git",
+      "desc": "Polymorphic Hooking Suite"
+    },
+    {
+      "name": "minhook",
+      "repo": "https://github.com/TsudaKageyu/minhook.git",
+      "desc": "Minimalist API Detour Library"
+    },
+    {
+      "name": "UE4SS",
+      "repo": "https://github.com/UE4SS-RE/RE-UE4SS.git",
+      "desc": "Unreal Engine 4/5 SDK Dumper & Lua Hooking"
+    },
+    {
+      "name": "Cpp2IL",
+      "repo": "https://github.com/SamboyCoding/Cpp2IL.git",
+      "desc": "Unity IL2CPP to IL/C# Reverse Tool"
+    }
+  ],
+  "Pillar_3_Assets_And_Shaders": [
+    {
+      "name": "assimp",
+      "repo": "https://github.com/assimp/assimp.git",
+      "desc": "3D Asset Importer"
+    },
+    {
+      "name": "SPIRV-Cross",
+      "repo": "https://github.com/KhronosGroup/SPIRV-Cross.git",
+      "desc": "Shader Decompiler & Transpiler"
+    },
+    {
+      "name": "DirectXTex",
+      "repo": "https://github.com/microsoft/DirectXTex.git",
+      "desc": "DirectX Texture Processing Engine"
+    },
+    {
+      "name": "vgmstream",
+      "repo": "https://github.com/vgmstream/vgmstream.git",
+      "desc": "Universal Game Audio Decoder"
+    }
+  ],
+  "Pillar_4_Engine_Core_And_ECS": [
+    {
+      "name": "flecs",
+      "repo": "https://github.com/SanderMertens/flecs.git",
+      "desc": "High-performance C/C++ ECS"
+    },
+    {
+      "name": "entt",
+      "repo": "https://github.com/skypjack/entt.git",
+      "desc": "Modern C++ Entity Component System"
+    },
+    {
+      "name": "JoltPhysics",
+      "repo": "https://github.com/jrouwe/JoltPhysics.git",
+      "desc": "Multi-core 3D Physics Engine"
+    },
+    {
+      "name": "recastnavigation",
+      "repo": "https://github.com/recastnavigation/recastnavigation.git",
+      "desc": "Navmesh & Pathfinding"
+    },
+    {
+      "name": "imgui",
+      "repo": "https://github.com/ocornut/imgui.git",
+      "desc": "Immediate Mode Graphical UI"
+    }
+  ],
+  "Academic_Research_Queries": [
+    "ti:decompilation OR abs:decompilation",
+    "ti:\"type inference\" AND abs:binary",
+    "ti:\"control flow\" AND abs:decompiler",
+    "ti:\"neural decompilation\" OR ti:\"LLM4Decompile\"",
+    "abs:\"symbolic execution\" AND ti:binary"
+  ]
+}

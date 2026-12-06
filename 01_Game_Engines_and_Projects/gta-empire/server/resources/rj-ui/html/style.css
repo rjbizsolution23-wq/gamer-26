@@ -1,0 +1,26 @@
+/* RJ UI — GTA Empire NUI Stylesheet */
+/* Brand: Cyan #06b6d4 → Pink #ec4899 | Dark BG #030712 */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', sans-serif; color: #fff; pointer-events: none; }
+
+#notifications-container {
+    position: fixed; top: 20px; right: 20px;
+    display: flex; flex-direction: column; gap: 8px; z-index: 9999;
+}
+.rj-notification {
+    background: rgba(3,7,18,0.92);
+    border-left: 4px solid #06b6d4;
+    border-radius: 8px; padding: 12px 16px;
+    min-width: 280px; max-width: 380px; font-size: 14px;
+    animation: slideIn 0.3s ease, fadeOut 0.3s ease var(--dur) forwards;
+    backdrop-filter: blur(10px);
+}
+.rj-notification.success { border-color: #10b981; }
+.rj-notification.error   { border-color: #ef4444; }
+.rj-notification.warning { border-color: #fbbf24; }
+@keyframes slideIn { from { transform:translateX(120%);opacity:0 } to { transform:translateX(0);opacity:1 } }
+@keyframes fadeOut { from { opacity:1 } to { opacity:0;transform:translateX(120%) } }
+
+#hud { position:fixed; bottom:20px; left:20px; font-size:13px; }
+#hud.hidden { display:none; }
+.hud-item { background:rgba(3,7,18,0.85); padding:6px 12px; border-radius:6px; margin-bottom:4px; }
